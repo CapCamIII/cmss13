@@ -16,7 +16,7 @@
 
 /datum/emergency_call/contractors/New()
 	..()
-	arrival_message = "[MAIN_SHIP_NAME], this is USCSS Samburan with Vanguard's Arrow International, Primary Operations; we are responding to your distress call and boarding in accordance with the Military Aid Act of 2162, authentication code Lima-18153."
+	arrival_message = "[MAIN_SHIP_NAME], this is USCSS Samburan with Vanguard's Arrow International, Primary Operations; we are responding to your distress call and boarding in accordance with the Military Aid Act of 2161, authentication code Lima-18153."
 	objectives = "Ensure the survival of the [MAIN_SHIP_NAME], eliminate any hostiles, and assist the crew in any way possible."
 
 
@@ -149,7 +149,7 @@
 		to_chat(M, SPAN_BOLD("You were soon after bought by Vanguard's Arrow International(VAI) to act as support personnel."))
 		to_chat(M, SPAN_BOLD("Some months after your purchase, you were assigned to the USCSS Samburan, a VAI transport vessel."))
 	to_chat(M, SPAN_WARNING("You are aware of the existance of xenomorphs, and the threat they pose."))
-	to_chat(M, SPAN_BOLD("You are employed by Vanguard's Arrow International(VAI), as a member of the VAI Research and Studies group(VAIRS)"))
+	to_chat(M, SPAN_BOLD("You are employed by Vanguard's Arrow International(VAI), as a member of the VAI Research and Studies Group(VAIRS)"))
 	to_chat(M, SPAN_BOLD("You are stationed on-board the USCSS Samburan, a de-milled Conestoga class purchased second-hand off the Colonial Marshals, who themselves bought it off the USASF following a tragic accident. The Samburan is considered by those who crew it as an unlucky 'ghost' ship."))
 	to_chat(M, SPAN_BOLD("The USCSS Samburan is staffed with crew of roughly 60 members of VAIPO, a support team of ten, and twenty others also assigned to VAIRS like yourself."))
 	to_chat(M, SPAN_BOLD("The VAIRS contingent onboard the Samburan's current mission is to patrol the Neroid sector and strike targets of opportunity, as part of VAIRS' ongoing campaign of sabotage and espionage against Weyland-Yutani, on behalf of the Grant Corporation, Lasalle Bionational, and other smaller companies and organisations."))

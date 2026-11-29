@@ -1,12 +1,366 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aa" = (
+/obj/structure/machinery/light/red{
+	dir = 4
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
+"ab" = (
+/obj/structure/surface/table/woodentable/fancy,
+/obj/item/reagent_container/hypospray/autoinjector/yautja,
+/turf/open/floor/wood/ship,
+/area/adminlevel/ert_station/vai_station)
+"ac" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/device/taperecorder{
+	pixel_x = 6
+	},
+/obj/item/storage/box/tapes{
+	pixel_x = 6;
+	pixel_y = 11
+	},
+/obj/item/folder/red{
+	pixel_x = -9;
+	pixel_y = 9
+	},
+/obj/item/folder/blue{
+	pixel_x = -9
+	},
+/obj/item/folder/black{
+	pixel_x = -9;
+	pixel_y = -8
+	},
+/obj/structure/sign/safety/ladder{
+	pixel_x = 33;
+	pixel_y = -9
+	},
+/obj/structure/sign/safety/maint{
+	pixel_x = 47;
+	pixel_y = -9
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
+"ad" = (
+/obj/structure/prop{
+	icon = 'icons/obj/structures/ladders.dmi';
+	icon_state = "ladder11";
+	name = "ladder";
+	desc = "A sturdy metal ladder."
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
 "ae" = (
 /turf/open/floor/almayer/sterile_green_side/north,
+/area/adminlevel/ert_station/vai_station)
+"af" = (
+/obj/structure/surface/table/woodentable/fancy,
+/obj/item/tool/lighter/zippo/gold{
+	pixel_x = 24;
+	pixel_y = 7
+	},
+/obj/item/ashtray/glass{
+	icon_state = "ashtray_half_gl";
+	pixel_x = 15;
+	pixel_y = 10
+	},
+/obj/structure/machinery/door_control/brbutton/alt{
+	pixel_y = 4;
+	id = "VAICommander";
+	name = "Door Lock"
+	},
+/turf/open/floor/wood/ship,
+/area/adminlevel/ert_station/vai_station)
+"ag" = (
+/obj/structure/surface/table/woodentable/fancy,
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/obj/structure/prop/ice_colony/ice_crystal{
+	dir = 8;
+	pixel_y = 4
+	},
+/turf/open/floor/wood/ship,
+/area/adminlevel/ert_station/vai_station)
+"ah" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/ashtray/plastic{
+	icon_state = "ashtray_full_bl";
+	pixel_x = -7;
+	pixel_y = 7
+	},
+/obj/item/paper_bin{
+	pixel_y = 8;
+	pixel_x = 8
+	},
+/obj/item/tool/pen{
+	pixel_x = 8;
+	pixel_y = 5
+	},
+/obj/structure/machinery/light/blue{
+	dir = 1
+	},
+/obj/item/reagent_container/hypospray/sedative{
+	pixel_y = 3
+	},
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"ai" = (
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/obj/structure/surface/table/woodentable/fancy,
+/obj/structure/prop/rock/brown{
+	pixel_y = 7;
+	dir = 9
+	},
+/turf/open/floor/wood/ship,
+/area/adminlevel/ert_station/vai_station)
+"aj" = (
+/obj/structure/surface/table/woodentable/fancy,
+/obj/structure/safe/floor{
+	pixel_y = -8
+	},
+/obj/item/stack/sheet/mineral/gold/small_stack,
+/obj/item/stack/sheet/mineral/gold/small_stack,
+/obj/item/stack/sheet/mineral/gold/small_stack,
+/obj/item/coin/silver/cia,
+/obj/item/weapon/gun/revolver/m44/custom/pkd_special,
+/obj/item/ammo_magazine/revolver/pkd,
+/obj/item/ammo_magazine/revolver/pkd,
+/obj/item/ammo_magazine/revolver/pkd,
+/obj/item/ammo_magazine/revolver/pkd,
+/obj/item/ammo_magazine/revolver/pkd,
+/obj/item/ammo_magazine/revolver/pkd,
+/obj/item/spacecash/c1000{
+	worth = 10000;
+	name = "10000 dollars"
+	},
+/obj/item/moneybag,
+/obj/item/moneybag,
+/turf/open/floor/wood/ship,
+/area/adminlevel/ert_station/vai_station)
+"ak" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/clothing/mask/gas/contractor{
+	pixel_y = 8;
+	pixel_x = 16
+	},
+/obj/item/clothing/mask/gas/contractor{
+	pixel_y = 8;
+	pixel_x = 3
+	},
+/obj/item/clothing/mask/gas/contractor{
+	pixel_x = 8
+	},
+/obj/item/clothing/mask/gas/contractor{
+	pixel_y = 8;
+	pixel_x = -7
+	},
+/obj/item/clothing/mask/gas/contractor{
+	pixel_y = 1;
+	pixel_x = -4
+	},
+/obj/item/clothing/mask/gas/contractor{
+	pixel_y = -2;
+	pixel_x = 18
+	},
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"al" = (
+/obj/structure/machinery/door/airlock/almayer{
+	name = "\improper Commander's Office";
+	dir = 2
+	},
+/obj/structure/machinery/door/poddoor/almayer/closed{
+	id = "VAICommander";
+	name = "Commander's Quarters"
+	},
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"am" = (
+/obj/structure/machinery/weather_siren{
+	name = "Alert Siren";
+	desc = "A siren used to play a loud siren to signal go-time.";
+	dir = 4
+	},
+/obj/structure/sign/safety/security{
+	pixel_x = -17;
+	pixel_y = -8
+	},
+/obj/structure/sign/safety/restrictedarea{
+	pixel_x = -17;
+	pixel_y = 6
+	},
+/turf/open/floor/almayer,
+/area/adminlevel/ert_station/vai_station)
+"an" = (
+/obj/structure/sign/poster/blacklight{
+	pixel_x = -13;
+	pixel_y = -26
+	},
+/turf/open/floor/almayer,
+/area/adminlevel/ert_station/vai_station)
+"ao" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	color = "#a6aeab";
+	dir = 4;
+	pixel_y = -10
+	},
+/obj/structure/extinguisher_cabinet/alt{
+	pixel_x = 26
+	},
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"ap" = (
+/obj/structure/sign/poster/clf{
+	pixel_x = -27
+	},
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"aq" = (
+/obj/structure/sign/safety/elevator{
+	pixel_x = 32;
+	pixel_y = 6
+	},
+/obj/structure/sign/safety/firingrange{
+	pixel_x = 32;
+	pixel_y = -8
+	},
+/obj/structure/sign/safety/flightcontrol{
+	pixel_x = 47;
+	pixel_y = 6
+	},
+/obj/structure/sign/safety/bridge{
+	pixel_x = 47;
+	pixel_y = -8
+	},
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"ar" = (
+/obj/structure/sign/safety/ammunition{
+	pixel_x = -17;
+	pixel_y = 6
+	},
+/obj/structure/sign/safety/security{
+	pixel_x = -17;
+	pixel_y = -8
+	},
+/obj/structure/sign/safety/fire_haz{
+	pixel_x = -32;
+	pixel_y = 6
+	},
+/obj/structure/sign/safety/restrictedarea{
+	pixel_x = -32;
+	pixel_y = -8
+	},
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"as" = (
+/obj/item/reagent_container/glass/bucket/mopbucket{
+	pixel_y = 14;
+	pixel_x = -2
+	},
+/obj/item/reagent_container/glass/bucket/mopbucket{
+	pixel_y = 14;
+	pixel_x = -2
+	},
+/obj/item/tool/wet_sign{
+	pixel_x = -15;
+	pixel_y = -4
+	},
+/turf/open/floor/almayer/plate,
 /area/adminlevel/ert_station/vai_station)
 "at" = (
 /obj/structure/machinery/bioprinter{
 	stored_metal = 125
 	},
 /turf/open/floor/almayer/sterile_green_side/north,
+/area/adminlevel/ert_station/vai_station)
+"au" = (
+/obj/structure/prop/invuln/overhead_pipe{
+	dir = 8;
+	pixel_y = 7
+	},
+/obj/structure/prop/invuln/pipe_water{
+	color = "#7ccc5f";
+	pixel_y = -7
+	},
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"av" = (
+/obj/structure/noticeboard{
+	pixel_y = 28;
+	pixel_x = 17;
+	desc_lore = "There's a sheet of paper pinned to the notice board, with names and dates written down on it."
+	},
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/clothing/head/beret/cm/red{
+	pixel_y = 13;
+	pixel_x = 5
+	},
+/obj/item/prop/tableflag{
+	pixel_y = 5;
+	pixel_x = -11
+	},
+/obj/structure/noticeboard{
+	pixel_y = 28;
+	pixel_x = 17;
+	desc_lore = "There's a sheet of paper pinned to the notice board, with names and dates written down on it."
+	},
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"aw" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/computer/emails{
+	pixel_y = 8
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
+"ax" = (
+/obj/structure/sign/poster/marshalls{
+	pixel_x = -26
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
+"ay" = (
+/obj/structure/bed/chair{
+	dir = 1;
+	pixel_y = 9;
+	pixel_x = -2
+	},
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"az" = (
+/obj/structure/bed/chair,
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"aA" = (
+/obj/structure/machinery/vending/walkman,
+/obj/structure/sign/safety/galley{
+	pixel_x = 32;
+	pixel_y = -6
+	},
+/obj/structure/sign/safety/cryo{
+	pixel_x = 47;
+	pixel_y = -6
+	},
+/obj/structure/sign/safety/stairs{
+	pixel_x = 39;
+	pixel_y = 9
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
+"aB" = (
+/obj/structure/platform_decoration/metal/almayer_smooth/west,
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"aC" = (
+/obj/structure/platform/metal/almayer_smooth/north,
+/turf/open/floor/almayer,
+/area/adminlevel/ert_station/vai_station)
+"aD" = (
+/obj/structure/platform/metal/almayer_smooth/north,
+/turf/open/floor/almayer/plate,
 /area/adminlevel/ert_station/vai_station)
 "aE" = (
 /obj/structure/filingcabinet{
@@ -19,6 +373,25 @@
 /obj/structure/largecrate/supply/floodlights,
 /turf/open/floor/plating/plating_catwalk,
 /area/adminlevel/ert_station/vai_station)
+"aG" = (
+/obj/structure/platform_decoration/metal/almayer_smooth/east,
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"aH" = (
+/obj/structure/platform_decoration/metal/almayer/east,
+/turf/open/floor/almayer,
+/area/adminlevel/ert_station/vai_station)
+"aI" = (
+/obj/structure/platform_decoration/metal/almayer/west,
+/turf/open/floor/almayer,
+/area/adminlevel/ert_station/vai_station)
+"aJ" = (
+/obj/structure/platform/metal/almayer_smooth/east,
+/obj/structure/platform_decoration/metal/almayer/northeast{
+	dir = 4
+	},
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
 "aK" = (
 /obj/structure/surface/table/reinforced/prison,
 /obj/item/weapon/gun/rifle/m41a/contractor{
@@ -29,6 +402,55 @@
 	current_mag = null
 	},
 /turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"aL" = (
+/obj/structure/surface/table/almayer,
+/obj/item/clothing/head/beret/contractor{
+	pixel_y = 11;
+	pixel_x = 8
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
+"aM" = (
+/obj/structure/prop/fake/railing{
+	dir = 4
+	},
+/obj/structure/prop/fake/railing,
+/turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
+"aN" = (
+/obj/structure/platform/metal/almayer_smooth/west,
+/obj/structure/platform_decoration/metal/almayer/west,
+/obj/structure/sign/poster/propaganda{
+	pixel_y = 32
+	},
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"aO" = (
+/obj/structure/platform_decoration/metal/almayer/northeast{
+	dir = 4
+	},
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"aP" = (
+/obj/structure/sign/safety/restrictedarea{
+	pixel_y = 27
+	},
+/obj/structure/sign/safety/biolab{
+	pixel_x = 15;
+	pixel_y = 27
+	},
+/turf/open/floor/almayer/dark_sterile,
+/area/adminlevel/ert_station/vai_station)
+"aQ" = (
+/obj/structure/stairs/perspective,
+/obj/structure/platform/metal/almayer/west,
+/turf/open/floor/almayer,
+/area/adminlevel/ert_station/vai_station)
+"aR" = (
+/obj/structure/stairs/perspective,
+/obj/structure/platform/metal/almayer/east,
+/turf/open/floor/almayer,
 /area/adminlevel/ert_station/vai_station)
 "aS" = (
 /obj/structure/bed/chair{
@@ -71,9 +493,142 @@
 /obj/structure/shuttle/part/dropship3/transparent/middle_right_wing,
 /turf/open/floor/plating,
 /area/adminlevel/ert_station/vai_station)
+"aV" = (
+/obj/structure/machinery/light/blue{
+	dir = 1
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
+"aW" = (
+/obj/structure/machinery/prop/almayer/CICmap/computer{
+	pixel_y = 20;
+	pixel_x = 10
+	},
+/obj/structure/machinery/computer/cameras{
+	pixel_x = -10;
+	pixel_y = 20
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
+"aX" = (
+/obj/structure/machinery/door/airlock/almayer/glass{
+	name = "\improper VAIS Station";
+	dir = 2
+	},
+/turf/open/floor/almayer/dark_sterile,
+/area/adminlevel/ert_station/vai_station)
+"aY" = (
+/obj/structure/stairs/perspective,
+/obj/structure/platform/metal/almayer/east,
+/obj/structure/machinery/weather_siren{
+	name = "Alert Siren";
+	desc = "A siren used to play a loud siren to signal go-time.";
+	dir = 8
+	},
+/turf/open/floor/almayer,
+/area/adminlevel/ert_station/vai_station)
 "aZ" = (
 /obj/structure/machinery/door/poddoor/almayer/open{
 	id = "VAIhanger"
+	},
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"ba" = (
+/obj/structure/stairs/perspective,
+/obj/structure/platform/metal/almayer/west,
+/obj/structure/machinery/weather_siren{
+	name = "Alert Siren";
+	desc = "A siren used to play a loud siren to signal go-time.";
+	dir = 4
+	},
+/turf/open/floor/almayer,
+/area/adminlevel/ert_station/vai_station)
+"bb" = (
+/obj/structure/closet/firecloset/full{
+	pixel_x = 8
+	},
+/obj/structure/closet/emcloset{
+	pixel_x = -8
+	},
+/turf/open/floor/almayer/cargo,
+/area/adminlevel/ert_station/vai_station)
+"bc" = (
+/obj/structure/platform_decoration/metal/almayer/southeast{
+	dir = 2
+	},
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"bd" = (
+/obj/structure/platform_decoration/metal/almayer/southwest{
+	dir = 1
+	},
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"be" = (
+/obj/structure/platform_decoration/metal/almayer/southeast{
+	dir = 2
+	},
+/turf/open/floor/almayer,
+/area/adminlevel/ert_station/vai_station)
+"bf" = (
+/obj/structure/platform_decoration/metal/almayer/southwest{
+	dir = 1
+	},
+/turf/open/floor/almayer,
+/area/adminlevel/ert_station/vai_station)
+"bg" = (
+/obj/structure/sign/safety/ladder{
+	pixel_y = 28;
+	pixel_x = 15
+	},
+/obj/structure/platform_decoration/metal/almayer/southeast{
+	dir = 2
+	},
+/turf/open/floor/almayer,
+/area/adminlevel/ert_station/vai_station)
+"bh" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "SE-out"
+	},
+/obj/structure/platform_decoration/metal/almayer/southwest{
+	dir = 1
+	},
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"bi" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	layer = 3.3
+	},
+/turf/open/floor/almayer,
+/area/adminlevel/ert_station/vai_station)
+"bj" = (
+/obj/structure/largecrate/supply/floodlights,
+/obj/item/paper/vairs_notice{
+	pixel_y = 4;
+	pixel_x = -5
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
+"bk" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/curtain/medical{
+	pixel_x = 32
+	},
+/obj/structure/machinery/recharger,
+/turf/open/floor/almayer/sterile_green_corner/east,
+/area/adminlevel/ert_station/vai_station)
+"bl" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"bm" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "NW-out";
+	pixel_y = 1
 	},
 /turf/open/floor/almayer/plate,
 /area/adminlevel/ert_station/vai_station)
@@ -88,6 +643,33 @@
 	pixel_y = 11
 	},
 /turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
+"bo" = (
+/obj/item/reagent_container/glass/bucket/mopbucket{
+	pixel_y = 17
+	},
+/turf/open/floor/almayer,
+/area/adminlevel/ert_station/vai_station)
+"bp" = (
+/obj/structure/sign/poster/propaganda{
+	pixel_y = 32
+	},
+/turf/open/floor/almayer/sterile_green_side/north,
+/area/adminlevel/ert_station/vai_station)
+"bq" = (
+/obj/structure/sign/safety/medical{
+	pixel_x = -18;
+	pixel_y = 7
+	},
+/obj/structure/sign/safety/outpatient{
+	pixel_y = -7;
+	pixel_x = -18
+	},
+/obj/structure/closet/emcloset,
+/obj/structure/sign/safety/autodoc{
+	pixel_x = -32
+	},
+/turf/open/floor/almayer/cargo,
 /area/adminlevel/ert_station/vai_station)
 "br" = (
 /obj/structure/shuttle/part/dropship3/left_outer_wing_connector,
@@ -122,6 +704,158 @@
 	},
 /turf/open/floor/wood/ship,
 /area/adminlevel/ert_station/vai_station)
+"bu" = (
+/obj/structure/closet/firecloset,
+/turf/open/floor/almayer/cargo,
+/area/adminlevel/ert_station/vai_station)
+"bv" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/obj/structure/bed/sofa/south/grey/left,
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"bw" = (
+/obj/structure/bed/sofa/south/grey/right,
+/turf/open/floor/almayer,
+/area/adminlevel/ert_station/vai_station)
+"bx" = (
+/obj/structure/machinery/door_control/brbutton{
+	pixel_y = 25;
+	pixel_x = 5;
+	name = "Hanger Controls";
+	id = "VAIhanger"
+	},
+/obj/structure/reagent_dispensers/water_cooler/stacks{
+	pixel_x = -10;
+	pixel_y = 18;
+	density = 0
+	},
+/turf/open/floor/almayer,
+/area/adminlevel/ert_station/vai_station)
+"by" = (
+/obj/structure/noticeboard{
+	pixel_y = 32
+	},
+/obj/structure/noticeboard{
+	pixel_y = 33;
+	icon_state = "notices_4";
+	desc = null;
+	name = "sticky notes"
+	},
+/turf/open/floor/almayer/plate,
+/area/adminlevel/ert_station/vai_station)
+"bz" = (
+/obj/structure/janitorialcart,
+/obj/item/reagent_container/spray/cleaner{
+	pixel_x = 4;
+	pixel_y = 8
+	},
+/obj/item/tool/mop{
+	pixel_x = -16
+	},
+/turf/open/floor/almayer,
+/area/adminlevel/ert_station/vai_station)
+"bA" = (
+/obj/structure/coatrack{
+	pixel_y = 19
+	},
+/obj/item/clothing/suit/storage/jacket/marine/rmc/service/iasf_combat_jacket{
+	pixel_y = 24
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
+"bB" = (
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/computer/emails{
+	dir = 8;
+	pixel_y = 8
+	},
+/obj/structure/machinery/light/blue{
+	dir = 4
+	},
+/obj/structure/sign/safety/ladder{
+	pixel_x = 33;
+	pixel_y = -9
+	},
+/obj/structure/sign/safety/maint{
+	pixel_x = 47;
+	pixel_y = -9
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
+"bC" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/sign/safety/maint{
+	pixel_y = 25
+	},
+/turf/open/floor/almayer/sterile_green_corner,
+/area/adminlevel/ert_station/vai_station)
+"bD" = (
+/obj/structure/closet/emcloset,
+/turf/open/floor/almayer/cargo,
+/area/adminlevel/ert_station/vai_station)
+"bE" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/turf/open/floor/almayer,
+/area/adminlevel/ert_station/vai_station)
+"bF" = (
+/obj/structure/sign/safety/medical{
+	pixel_y = -26
+	},
+/obj/structure/sign/safety/autodoc{
+	pixel_x = 15;
+	pixel_y = -26
+	},
+/turf/open/floor/almayer,
+/area/adminlevel/ert_station/vai_station)
+"bG" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "SE-out"
+	},
+/turf/open/floor/almayer,
+/area/adminlevel/ert_station/vai_station)
+"bH" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "SW-out";
+	layer = 2.5
+	},
+/turf/open/floor/almayer,
+/area/adminlevel/ert_station/vai_station)
+"bI" = (
+/obj/structure/sign/safety/maint{
+	pixel_x = -17
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
+"bJ" = (
+/obj/structure/sign/safety/maint{
+	pixel_x = 39;
+	pixel_y = -7
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
+"bK" = (
+/obj/structure/sign/safety/high_voltage{
+	pixel_x = -16;
+	pixel_y = -8
+	},
+/obj/structure/sign/safety/maint{
+	pixel_y = 6;
+	pixel_x = -16
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
+"bL" = (
+/obj/structure/largecrate/random/case,
+/turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
+"bM" = (
+/obj/structure/largecrate/random/case/small,
+/turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
 "bN" = (
 /obj/structure/prop/invuln/overhead_pipe{
 	icon_state = "intact";
@@ -129,6 +863,22 @@
 	pixel_x = 4
 	},
 /turf/open/floor/wood/ship,
+/area/adminlevel/ert_station/vai_station)
+"bO" = (
+/obj/structure/largecrate/random/secure,
+/turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
+"bP" = (
+/obj/structure/largecrate/supply/supplies/wy_emergency_food,
+/turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
+"bQ" = (
+/obj/structure/largecrate,
+/turf/open/floor/plating/plating_catwalk,
+/area/adminlevel/ert_station/vai_station)
+"bR" = (
+/obj/structure/largecrate/random/case/double,
+/turf/open/floor/plating/plating_catwalk,
 /area/adminlevel/ert_station/vai_station)
 "bV" = (
 /obj/structure/machinery/door/airlock/multi_tile/almayer{
@@ -215,17 +965,6 @@
 	pixel_x = 6
 	},
 /turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
-/area/adminlevel/ert_station/vai_station)
-"dv" = (
-/obj/structure/machinery/door/airlock/almayer{
-	name = "\improper Commander's Office";
-	dir = 2
-	},
-/obj/structure/machinery/door/poddoor/almayer/closed{
-	id = "VAICommander";
-	name = "Commander's Quarters"
-	},
-/turf/closed/wall/almayer/outer,
 /area/adminlevel/ert_station/vai_station)
 "dx" = (
 /obj/structure/machinery/crema_switch{
@@ -520,11 +1259,18 @@
 /area/adminlevel/ert_station/vai_station)
 "gC" = (
 /obj/structure/surface/table/almayer,
-/obj/item/clothing/head/beret/contractor{
-	pixel_y = 11;
-	pixel_x = 8
+/obj/item/device/megaphone{
+	pixel_y = 9;
+	pixel_x = 12
 	},
-/turf/open/floor/almayer/plate,
+/obj/item/map/galaxy{
+	pixel_x = -15;
+	pixel_y = 6
+	},
+/obj/item/map/current_map{
+	pixel_x = 5
+	},
+/turf/open/floor/plating/plating_catwalk,
 /area/adminlevel/ert_station/vai_station)
 "gH" = (
 /obj/structure/machinery/light/small/blue{
@@ -628,21 +1374,19 @@
 /area/adminlevel/ert_station/vai_station)
 "iz" = (
 /obj/structure/surface/table/reinforced/prison,
-/obj/item/ashtray/plastic{
-	icon_state = "ashtray_full_bl";
-	pixel_x = -7;
-	pixel_y = 7
+/obj/item/device/walkman/white_band{
+	pixel_x = 6
 	},
-/obj/item/paper_bin{
-	pixel_y = 8;
-	pixel_x = 8
+/obj/item/device/cassette_tape/hiphop{
+	pixel_x = 6;
+	pixel_y = 13
 	},
-/obj/item/tool/pen{
-	pixel_x = 8;
-	pixel_y = 5
+/obj/item/device/camera{
+	pixel_y = 9;
+	pixel_x = -8
 	},
-/obj/structure/machinery/light/blue{
-	dir = 1
+/obj/item/device/camera_film{
+	pixel_x = -7
 	},
 /turf/open/floor/plating/plating_catwalk,
 /area/adminlevel/ert_station/vai_station)
@@ -870,17 +1614,6 @@
 	icon_state = "67"
 	},
 /area/adminlevel/ert_station/vai_station)
-"kP" = (
-/obj/structure/prop/invuln/overhead_pipe{
-	dir = 8;
-	pixel_y = 7
-	},
-/obj/structure/prop/invuln/pipe_water{
-	color = "#7ccc5f";
-	pixel_y = -7
-	},
-/turf/open/floor/almayer,
-/area/adminlevel/ert_station/vai_station)
 "kQ" = (
 /obj/structure/machinery/vending/cola,
 /turf/open/floor/plating/plating_catwalk,
@@ -1015,13 +1748,6 @@
 /obj/structure/machinery/door/airlock/almayer{
 	dir = 1;
 	name = "\improper Research"
-	},
-/turf/open/floor/almayer/dark_sterile,
-/area/adminlevel/ert_station/vai_station)
-"lI" = (
-/obj/structure/machinery/door/airlock/almayer/glass{
-	name = "\improper VAIRS Station";
-	dir = 2
 	},
 /turf/open/floor/almayer/dark_sterile,
 /area/adminlevel/ert_station/vai_station)
@@ -1176,13 +1902,16 @@
 /turf/open/floor/plating/plating_catwalk,
 /area/adminlevel/ert_station/vai_station)
 "oa" = (
-/obj/structure/machinery/door_control/brbutton{
-	pixel_y = 25;
-	pixel_x = 5;
-	name = "Hanger Controls";
-	id = "VAIhanger"
+/obj/structure/surface/table/almayer,
+/obj/item/storage/box/cups{
+	pixel_x = 8;
+	pixel_y = 9
 	},
-/turf/open/floor/almayer,
+/obj/item/prop/magazine/boots/n117{
+	pixel_x = -3;
+	pixel_y = 3
+	},
+/turf/open/floor/almayer/plate,
 /area/adminlevel/ert_station/vai_station)
 "oA" = (
 /obj/structure/surface/table/almayer,
@@ -1353,22 +2082,6 @@
 	pixel_y = -10
 	},
 /turf/open/floor/almayer/plate,
-/area/adminlevel/ert_station/vai_station)
-"rq" = (
-/obj/structure/sign/poster/art2{
-	pixel_y = 6;
-	pixel_x = -28
-	},
-/obj/structure/prop/invuln/overhead_pipe{
-	dir = 8;
-	pixel_y = 7
-	},
-/obj/structure/machinery/weather_siren{
-	name = "Alert Siren";
-	desc = "A siren used to play a loud siren to signal go-time.";
-	dir = 4
-	},
-/turf/open/floor/almayer,
 /area/adminlevel/ert_station/vai_station)
 "rr" = (
 /obj/structure/machinery/door/airlock/almayer/maint{
@@ -1578,17 +2291,6 @@
 	},
 /turf/open/floor/almayer,
 /area/adminlevel/ert_station/vai_station)
-"uf" = (
-/obj/structure/surface/table/almayer,
-/obj/structure/machinery/computer/emails{
-	dir = 8;
-	pixel_y = 8
-	},
-/obj/structure/machinery/light/blue{
-	dir = 4
-	},
-/turf/open/floor/plating/plating_catwalk,
-/area/adminlevel/ert_station/vai_station)
 "ug" = (
 /turf/open/floor/almayer/sterile_green_side/west,
 /area/adminlevel/ert_station/vai_station)
@@ -1598,15 +2300,6 @@
 	dir = 2
 	},
 /turf/open/floor/almayer/plate,
-/area/adminlevel/ert_station/vai_station)
-"ut" = (
-/obj/structure/prop/hybrisa/misc/commandosuitemptyprop{
-	pixel_y = 4
-	},
-/obj/structure/window/reinforced{
-	dir = 8
-	},
-/turf/open/floor/wood/ship,
 /area/adminlevel/ert_station/vai_station)
 "uz" = (
 /obj/structure/shuttle/part/dropship3/transparent/engine_right_cap,
@@ -1626,13 +2319,6 @@
 	pixel_x = -18
 	},
 /turf/open/floor/wood/ship,
-/area/adminlevel/ert_station/vai_station)
-"uD" = (
-/obj/structure/machinery/vending/cola{
-	pixel_y = 20;
-	density = 0
-	},
-/turf/open/floor/plating/plating_catwalk,
 /area/adminlevel/ert_station/vai_station)
 "uH" = (
 /obj/structure/window/reinforced{
@@ -1674,12 +2360,11 @@
 /turf/open/floor/plating/plating_catwalk,
 /area/adminlevel/ert_station/vai_station)
 "uS" = (
-/obj/structure/surface/table/almayer,
-/obj/structure/machinery/door_control/brbutton/alt{
-	pixel_y = 5;
-	id = "VAIhanger"
+/obj/structure/prop/fake/railing{
+	dir = 8
 	},
-/turf/open/floor/almayer/plate,
+/obj/structure/prop/fake/railing,
+/turf/open/floor/plating/plating_catwalk,
 /area/adminlevel/ert_station/vai_station)
 "uZ" = (
 /obj/structure/surface/table/reinforced/prison,
@@ -1687,14 +2372,6 @@
 	pixel_y = 8
 	},
 /turf/open/floor/almayer/plate,
-/area/adminlevel/ert_station/vai_station)
-"vd" = (
-/obj/structure/machinery/weather_siren{
-	name = "Alert Siren";
-	desc = "A siren used to play a loud siren to signal go-time.";
-	dir = 4
-	},
-/turf/open/floor/almayer,
 /area/adminlevel/ert_station/vai_station)
 "vh" = (
 /obj/structure/dropship_equipment/weapon/heavygun,
@@ -1772,29 +2449,6 @@
 /obj/structure/shuttle/part/dropship3/left_inner_wing_connector,
 /turf/open/floor/plating,
 /area/adminlevel/ert_station/vai_station)
-"wN" = (
-/obj/structure/surface/table/reinforced/prison,
-/obj/item/clothing/mask/gas/contractor{
-	pixel_y = 8;
-	pixel_x = 16
-	},
-/obj/item/clothing/mask/gas/contractor{
-	pixel_y = 8;
-	pixel_x = 3
-	},
-/obj/item/clothing/mask/gas/contractor{
-	pixel_x = 8
-	},
-/obj/item/clothing/mask/gas/contractor{
-	pixel_y = 8;
-	pixel_x = -7
-	},
-/obj/item/clothing/mask/gas/contractor{
-	pixel_y = 1;
-	pixel_x = -4
-	},
-/turf/open/floor/almayer/plate,
-/area/adminlevel/ert_station/vai_station)
 "wO" = (
 /obj/structure/surface/table/almayer,
 /obj/item/weapon/gun/pistol/skorpion{
@@ -1866,13 +2520,6 @@
 	pixel_x = -8
 	},
 /turf/open/floor/almayer,
-/area/adminlevel/ert_station/vai_station)
-"xm" = (
-/obj/structure/machinery/door/airlock/multi_tile/almayer/glass{
-	name = "\improper Armory";
-	dir = 2
-	},
-/turf/open/floor/almayer/plate,
 /area/adminlevel/ert_station/vai_station)
 "xn" = (
 /obj/structure/surface/table/reinforced/prison,
@@ -1962,18 +2609,11 @@
 /area/adminlevel/ert_station/vai_station)
 "yq" = (
 /obj/structure/surface/table/almayer,
-/obj/item/device/megaphone{
-	pixel_y = 9;
-	pixel_x = 12
+/obj/structure/machinery/door_control/brbutton/alt{
+	pixel_y = 5;
+	id = "VAIhanger"
 	},
-/obj/item/map/galaxy{
-	pixel_x = -15;
-	pixel_y = 6
-	},
-/obj/item/map/current_map{
-	pixel_x = 5
-	},
-/turf/open/floor/almayer,
+/turf/open/floor/plating/plating_catwalk,
 /area/adminlevel/ert_station/vai_station)
 "yC" = (
 /obj/structure/machinery/door/poddoor/hybrisa{
@@ -2101,10 +2741,6 @@
 /turf/closed/shuttle/dropship3{
 	icon_state = "31"
 	},
-/area/adminlevel/ert_station/vai_station)
-"zN" = (
-/obj/structure/surface/table/reinforced/prison,
-/turf/open/floor/almayer/sterile_green_corner,
 /area/adminlevel/ert_station/vai_station)
 "zP" = (
 /obj/structure/extinguisher_cabinet/alt{
@@ -2322,20 +2958,6 @@
 /obj/structure/shuttle/part/dropship3/lower_left_wall,
 /turf/open/floor/plating,
 /area/adminlevel/ert_station/vai_station)
-"CF" = (
-/obj/structure/surface/table/almayer,
-/obj/structure/machinery/computer/emails{
-	pixel_y = 8
-	},
-/obj/item/weapon/gun/rifle/m41a/elite{
-	random_spawn_chance = 0;
-	current_mag = null;
-	anchored = 1;
-	pixel_y = 31;
-	desc = "A modified version M41A Pulse Rifle MK2, re-engineered for better weight, handling and accuracy. Fires precise two-round bursts. Given only to elite units. Clearly works well as a wall-mount too."
-	},
-/turf/open/floor/plating/plating_catwalk,
-/area/adminlevel/ert_station/vai_station)
 "CL" = (
 /obj/structure/prop/invuln/overhead_pipe{
 	dir = 8;
@@ -2419,27 +3041,8 @@
 	},
 /turf/open/floor/almayer/plate,
 /area/adminlevel/ert_station/vai_station)
-"DM" = (
-/obj/structure/surface/table/woodentable/fancy,
-/obj/structure/prop/rock/brown{
-	pixel_y = 7;
-	dir = 9
-	},
-/obj/structure/window/reinforced{
-	dir = 8
-	},
-/turf/open/floor/wood/ship,
-/area/adminlevel/ert_station/vai_station)
 "DQ" = (
 /turf/open/floor/almayer/sterile_green_side/northeast,
-/area/adminlevel/ert_station/vai_station)
-"DX" = (
-/obj/structure/machinery/weather_siren{
-	name = "Alert Siren";
-	desc = "A siren used to play a loud siren to signal go-time.";
-	dir = 8
-	},
-/turf/open/floor/almayer,
 /area/adminlevel/ert_station/vai_station)
 "Eh" = (
 /obj/structure/machinery/door/airlock/multi_tile/almayer{
@@ -2462,10 +3065,6 @@
 "Er" = (
 /obj/structure/shuttle/part/dropship3/right_inner_wing_connector,
 /turf/open/floor/plating,
-/area/adminlevel/ert_station/vai_station)
-"Eu" = (
-/obj/structure/machinery/vending/walkman,
-/turf/open/floor/plating/plating_catwalk,
 /area/adminlevel/ert_station/vai_station)
 "EA" = (
 /turf/open/floor/almayer/research/containment/floor2/west,
@@ -2545,24 +3144,6 @@
 	},
 /turf/open/floor/wood/ship,
 /area/adminlevel/ert_station/vai_station)
-"FE" = (
-/obj/structure/surface/table/reinforced/prison,
-/obj/item/device/walkman/white_band{
-	pixel_x = 6
-	},
-/obj/item/device/cassette_tape/hiphop{
-	pixel_x = 6;
-	pixel_y = 13
-	},
-/obj/item/device/camera{
-	pixel_y = 9;
-	pixel_x = -8
-	},
-/obj/item/device/camera_film{
-	pixel_x = -7
-	},
-/turf/open/floor/almayer/plate,
-/area/adminlevel/ert_station/vai_station)
 "FG" = (
 /turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
 /area/adminlevel/ert_station/vai_station)
@@ -2602,13 +3183,6 @@
 	dir = 8
 	},
 /turf/open/floor/plating/plating_catwalk,
-/area/adminlevel/ert_station/vai_station)
-"Gp" = (
-/obj/structure/surface/table/reinforced/prison,
-/obj/structure/curtain/medical{
-	pixel_x = 32
-	},
-/turf/open/floor/almayer/sterile_green_corner/east,
 /area/adminlevel/ert_station/vai_station)
 "Gt" = (
 /obj/structure/surface/table/reinforced/prison,
@@ -2743,25 +3317,6 @@
 /obj/item/weapon/twohanded/folded_metal_chair,
 /turf/open/floor/almayer/plate,
 /area/adminlevel/ert_station/vai_station)
-"Ig" = (
-/obj/structure/surface/table/woodentable/fancy,
-/obj/structure/prop/ice_colony/ice_crystal{
-	dir = 8;
-	pixel_y = 4
-	},
-/turf/open/floor/wood/ship,
-/area/adminlevel/ert_station/vai_station)
-"Ip" = (
-/obj/item/reagent_container/glass/bucket/mopbucket{
-	pixel_y = 14;
-	pixel_x = -2
-	},
-/obj/item/tool/wet_sign{
-	pixel_x = -15;
-	pixel_y = -4
-	},
-/turf/open/floor/almayer,
-/area/adminlevel/ert_station/vai_station)
 "Iz" = (
 /obj/structure/machinery/light/small/blue{
 	dir = 8
@@ -2777,11 +3332,11 @@
 /area/adminlevel/ert_station/vai_station)
 "IN" = (
 /obj/structure/filingcabinet{
-	pixel_x = 8;
+	pixel_x = -8;
 	pixel_y = 17
 	},
 /obj/structure/filingcabinet{
-	pixel_x = -8;
+	pixel_x = 8;
 	pixel_y = 17
 	},
 /turf/open/floor/almayer/plate,
@@ -2885,33 +3440,6 @@
 	},
 /turf/open/floor/almayer/sterile_green_side,
 /area/adminlevel/ert_station/vai_station)
-"JN" = (
-/obj/structure/surface/table/woodentable/fancy,
-/obj/structure/safe/floor{
-	pixel_y = -8
-	},
-/obj/item/stack/sheet/mineral/gold/small_stack,
-/obj/item/stack/sheet/mineral/gold/small_stack,
-/obj/item/stack/sheet/mineral/gold/small_stack,
-/obj/item/stack/sheet/mineral/gold/small_stack,
-/obj/item/stack/sheet/mineral/gold/small_stack,
-/obj/item/stack/sheet/mineral/gold/small_stack,
-/obj/item/coin/silver/cia,
-/obj/item/weapon/gun/revolver/m44/custom/pkd_special,
-/obj/item/ammo_magazine/revolver/pkd,
-/obj/item/ammo_magazine/revolver/pkd,
-/obj/item/ammo_magazine/revolver/pkd,
-/obj/item/ammo_magazine/revolver/pkd,
-/obj/item/ammo_magazine/revolver/pkd,
-/obj/item/ammo_magazine/revolver/pkd,
-/obj/item/spacecash/c1000{
-	worth = 10000;
-	name = "10000 dollars"
-	},
-/obj/item/moneybag,
-/obj/item/moneybag,
-/turf/open/floor/wood/ship,
-/area/adminlevel/ert_station/vai_station)
 "JQ" = (
 /obj/structure/ship_ammo/heavygun/antitank{
 	pixel_y = 14
@@ -3008,24 +3536,6 @@
 "Lx" = (
 /obj/structure/platform_decoration/metal/almayer/west,
 /turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
-/area/adminlevel/ert_station/vai_station)
-"Ly" = (
-/obj/structure/surface/table/woodentable/fancy,
-/obj/item/tool/lighter/zippo/gold{
-	pixel_x = 24;
-	pixel_y = 7
-	},
-/obj/item/ashtray/glass{
-	icon_state = "ashtray_half_gl";
-	pixel_x = 15;
-	pixel_y = 10
-	},
-/obj/structure/machinery/door_control/brbutton/alt{
-	pixel_y = 4;
-	id = "VAIhanger";
-	name = "Door Lock"
-	},
-/turf/open/floor/wood/ship,
 /area/adminlevel/ert_station/vai_station)
 "LG" = (
 /obj/structure/prop/hybrisa/misc/machinery/screens/multimonitorsmall_on{
@@ -3154,17 +3664,6 @@
 	dir = 1
 	},
 /turf/open/floor/plating/plating_catwalk,
-/area/adminlevel/ert_station/vai_station)
-"Nm" = (
-/obj/structure/machinery/prop/almayer/CICmap/computer{
-	pixel_y = 20;
-	pixel_x = 9
-	},
-/obj/structure/machinery/computer/cameras{
-	pixel_x = -11;
-	pixel_y = 20
-	},
-/turf/open/floor/almayer,
 /area/adminlevel/ert_station/vai_station)
 "Np" = (
 /obj/structure/morgue{
@@ -3302,12 +3801,6 @@
 	},
 /turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
 /area/adminlevel/ert_station/vai_station)
-"Pj" = (
-/obj/structure/bed/chair/office/dark{
-	dir = 1
-	},
-/turf/open/floor/plating/plating_catwalk,
-/area/adminlevel/ert_station/vai_station)
 "Pn" = (
 /obj/structure/filingcabinet{
 	pixel_x = -9
@@ -3368,23 +3861,6 @@
 	dir = 4
 	},
 /turf/open/floor/plating/plating_catwalk,
-/area/adminlevel/ert_station/vai_station)
-"Rd" = (
-/obj/structure/noticeboard{
-	pixel_y = 28;
-	pixel_x = 17;
-	desc_lore = "There's a sheet of paper pinned to the notice board, with names and dates written down on it."
-	},
-/obj/structure/surface/table/reinforced/prison,
-/obj/item/clothing/head/beret/cm/red{
-	pixel_y = 13;
-	pixel_x = 5
-	},
-/obj/item/prop/tableflag{
-	pixel_y = 5;
-	pixel_x = -11
-	},
-/turf/open/floor/almayer/plate,
 /area/adminlevel/ert_station/vai_station)
 "Rg" = (
 /obj/structure/machinery/iv_drip,
@@ -3511,24 +3987,8 @@
 /turf/open/floor/plating,
 /area/adminlevel/ert_station/vai_station)
 "Tq" = (
-/obj/structure/surface/table/reinforced/prison,
-/obj/item/device/taperecorder{
-	pixel_x = 6
-	},
-/obj/item/storage/box/tapes{
-	pixel_x = 6;
-	pixel_y = 11
-	},
-/obj/item/folder/red{
-	pixel_x = -9;
-	pixel_y = 9
-	},
-/obj/item/folder/blue{
-	pixel_x = -9
-	},
-/obj/item/folder/black{
-	pixel_x = -9;
-	pixel_y = -8
+/obj/structure/bed/chair/office/dark{
+	dir = 1
 	},
 /turf/open/floor/almayer/plate,
 /area/adminlevel/ert_station/vai_station)
@@ -3538,17 +3998,6 @@
 	pixel_y = 7
 	},
 /turf/open/floor/wood/ship,
-/area/adminlevel/ert_station/vai_station)
-"TL" = (
-/obj/structure/sign/safety/medical{
-	pixel_x = -21;
-	pixel_y = 7
-	},
-/obj/structure/sign/safety/outpatient{
-	pixel_y = -7;
-	pixel_x = -21
-	},
-/turf/open/floor/almayer/plate,
 /area/adminlevel/ert_station/vai_station)
 "TN" = (
 /obj/structure/bookcase{
@@ -4073,12 +4522,6 @@
 /obj/structure/machinery/light/blue,
 /turf/open/floor/plating/plating_catwalk,
 /area/adminlevel/ert_station/vai_station)
-"ZK" = (
-/obj/structure/machinery/light/blue{
-	dir = 1
-	},
-/turf/open/floor/almayer,
-/area/adminlevel/ert_station/vai_station)
 "ZN" = (
 /obj/structure/ship_ammo/minirocket,
 /turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
@@ -4120,7 +4563,7 @@ Dk
 Dk
 Dk
 Dk
-Dk
+Ep
 Ep
 Ep
 Ep
@@ -4171,7 +4614,7 @@ iU
 zH
 xn
 Gt
-fg
+Dk
 Dk
 Ep
 Ep
@@ -4223,20 +4666,20 @@ KJ
 KJ
 KJ
 KJ
-se
+fg
 Dk
 Dk
 Dk
 Dk
 Dk
 Dk
-Dk
-Dk
-Dk
-Dk
-Dk
-Dk
-Dk
+Ep
+Ep
+Ep
+Ep
+Ep
+Ep
+Ep
 Dk
 Gm
 Dm
@@ -4275,20 +4718,20 @@ KJ
 KJ
 KJ
 KJ
-ec
+se
 Km
 hM
 HB
 aE
 Km
-Iz
-Km
-eI
-dx
-Uk
-su
-nY
-Uk
+Dk
+Dk
+Dk
+Dk
+Dk
+Dk
+Dk
+Dk
 Km
 nY
 nY
@@ -4327,16 +4770,16 @@ cZ
 cZ
 cZ
 cZ
-Lp
+ec
 lE
 ae
 KJ
 gh
 Km
-KJ
+Iz
 Km
-su
-nY
+eI
+dx
 Uk
 su
 nY
@@ -4379,20 +4822,20 @@ iN
 wa
 Vr
 Zm
+Lp
 Km
-Km
-jU
+ae
 Hc
 JL
 Km
 KJ
 Km
-Np
+su
 nY
 Uk
 su
 nY
-Wl
+Uk
 Km
 rL
 nY
@@ -4433,18 +4876,18 @@ Mb
 cM
 Km
 Km
-ae
+jU
 KJ
 ec
-lI
+Km
 KJ
-Jr
-Gh
-Gh
-Gh
-Gh
-Gh
-XE
+Km
+Np
+nY
+Uk
+su
+nY
+Wl
 Km
 XX
 Gh
@@ -4485,18 +4928,18 @@ BI
 cM
 Km
 Km
-qX
-cZ
-mh
-Km
+bp
 KJ
-Km
-PY
-nY
-qp
-nY
-nY
-ZX
+ec
+aX
+KJ
+Jr
+Gh
+Gh
+Gh
+Gh
+Gh
+XE
 Km
 EU
 nY
@@ -4537,23 +4980,23 @@ co
 cM
 Km
 Km
+qX
+cZ
+mh
 Km
+aP
 Km
+PY
+nY
+qp
+nY
+nY
+ZX
 Km
-Km
-KJ
-Km
-Km
-nf
-oT
-bn
-Vy
-Km
-Km
-Km
-Xc
-Km
-Km
+Gh
+Gh
+Gh
+Gh
 Dk
 IN
 Gh
@@ -4588,27 +5031,27 @@ lp
 lp
 cU
 Km
-SN
-qD
-Jb
-Pt
-Km
-hM
-st
 Km
 Km
 Km
 Km
 Km
+KJ
 Km
-XF
-kr
-Uo
-vd
-xg
+Km
+nf
+oT
+bn
+Vy
+Km
+Km
+Km
+Xc
+Km
+Km
 Dk
 iz
-Pj
+nY
 nY
 Dk
 "}
@@ -4640,28 +5083,28 @@ Km
 Km
 Km
 Km
-at
-KJ
-KJ
-se
+SN
+qD
+Jb
+Pt
 Km
-ae
-UJ
-Sx
-GD
-Sx
+hM
+st
 Km
-ew
-fC
-Rw
-Gh
-Gh
-Gh
-wN
+Km
+Km
+Km
+Km
+Km
+XF
+kr
+Uo
+am
+xg
 Dk
-Dk
+ah
 Tq
-FE
+Gh
 Dk
 "}
 (12,1,1) = {"
@@ -4691,29 +5134,29 @@ nY
 AJ
 nY
 nY
-rd
-ae
-KJ
-Au
-mh
-uk
-ae
-hd
-GQ
-Xp
-Os
 Km
-MO
-Uo
-Uo
-Uo
-Uo
-Uo
-VA
-Nc
+at
+KJ
+KJ
+se
+Km
+ae
+UJ
+Sx
+GD
+Sx
+Km
+ew
+fC
+Rw
+Gh
+Gh
+Gh
+ak
 Dk
 Dk
-Dk
+ac
+nY
 Dk
 "}
 (13,1,1) = {"
@@ -4743,30 +5186,30 @@ nY
 nY
 nY
 nY
-Km
-zN
-il
-Gp
-Km
-Km
-VT
+rd
+ae
 KJ
-KJ
-KJ
-ec
+Au
+mh
+uk
+ae
+hd
+GQ
+Xp
+Os
 Km
-DH
-Gh
-aK
-Gh
-aK
-Gh
-Gh
-ij
+MO
+Uo
+Uo
+Uo
+Uo
+Uo
+VA
+Nc
 Dk
-Ep
-Ep
-Ep
+Dk
+lK
+Dk
 "}
 (14,1,1) = {"
 Ep
@@ -4796,29 +5239,29 @@ Km
 Km
 lK
 Km
+bC
+il
+bk
 Km
-gf
-gf
 Km
-Cd
-YN
+VT
 KJ
 KJ
 KJ
 ec
 Km
-xc
-Uo
-Vf
-Uo
-Vf
-Uo
-Uo
-Af
+DH
+Gh
+aK
+Gh
+aK
+Gh
+Gh
+ij
 Dk
-Ep
-Ep
-Ep
+ad
+aa
+Dk
 "}
 (15,1,1) = {"
 Ep
@@ -4845,32 +5288,32 @@ nY
 nY
 zR
 nY
-nY
+bI
 Uo
 Km
 Km
-hM
-ug
-ug
+gf
+gf
+Km
+Cd
 YN
 KJ
 KJ
 KJ
-KJ
-pP
+ec
 Km
-HN
-Gh
-wp
-Gh
-wp
-Gh
-Gh
-Sa
+xc
+Uo
+Vf
+Uo
+Vf
+Uo
+Uo
+Af
 Dk
-Ep
-Ep
-Ep
+Dk
+Dk
+Dk
 "}
 (16,1,1) = {"
 Ep
@@ -4901,6 +5344,58 @@ nY
 Uo
 Km
 Km
+hM
+ug
+ug
+YN
+KJ
+KJ
+KJ
+KJ
+pP
+Km
+HN
+Gh
+wp
+Gh
+wp
+Gh
+Gh
+Sa
+Dk
+Ep
+Ep
+Ep
+"}
+(17,1,1) = {"
+Ep
+Ep
+Ep
+Ep
+Dk
+ny
+Gh
+bK
+nY
+Du
+mH
+mH
+mH
+cz
+jp
+IB
+ND
+mH
+cz
+cz
+cz
+cz
+mH
+zy
+nY
+bG
+Km
+Km
 gR
 tI
 KJ
@@ -4919,58 +5414,6 @@ Uo
 Uo
 Uo
 cC
-Dk
-Ep
-Ep
-Ep
-"}
-(17,1,1) = {"
-Ep
-Ep
-Ep
-Ep
-Dk
-ny
-Gh
-nY
-nY
-Du
-mH
-mH
-mH
-cz
-jp
-IB
-ND
-mH
-cz
-cz
-cz
-cz
-mH
-zy
-nY
-Uo
-Km
-Km
-YA
-Xy
-KJ
-KJ
-Rg
-KJ
-Rg
-KJ
-ec
-Km
-mD
-Gh
-aK
-Gh
-aK
-Gh
-Gh
-eb
 Dk
 Ep
 Ep
@@ -5002,10 +5445,10 @@ qW
 qW
 JZ
 nY
-Uo
-Uo
+bi
 Km
-qu
+Km
+YA
 Xy
 KJ
 KJ
@@ -5013,16 +5456,16 @@ Rg
 KJ
 Rg
 KJ
-ni
+ec
 Km
-Uo
-Uo
-Vf
-Uo
-dJ
-Uo
-Uo
-Yc
+mD
+Gh
+aK
+Gh
+aK
+Gh
+Gh
+eb
 Dk
 Ep
 Ep
@@ -5054,27 +5497,27 @@ qW
 qW
 JZ
 nY
-Uo
-Uo
+bi
+bu
 Km
 qu
 Xy
 KJ
 KJ
-mo
+Rg
 KJ
-mo
-Au
-Xa
+Rg
+KJ
+ni
 Km
-Gh
-Gh
-wp
-Gh
-wp
-Gh
-mA
-jG
+Uo
+Uo
+Vf
+Uo
+dJ
+Uo
+Uo
+Yc
 Dk
 Ep
 Ep
@@ -5106,27 +5549,27 @@ qW
 hz
 JZ
 nY
-Uo
-Uo
+bH
+bD
 Km
-LM
-ek
+qu
+Xy
 KJ
 KJ
+mo
 KJ
-KJ
-KJ
-ec
+mo
+Au
+Xa
 Km
-Km
-XL
-XL
-XL
-xB
-Xm
-Uo
-rV
-Dk
+Gh
+Gh
+wp
+Gh
+wp
+Gh
+mA
+jG
 Dk
 Ep
 Ep
@@ -5159,27 +5602,27 @@ qW
 JZ
 nY
 Uo
-Uo
-mz
-qX
-cZ
-cZ
-cZ
-cZ
-dS
-DQ
-ec
-pU
+bE
 Km
-LY
-Gh
-Pn
-Gh
-Ay
-zw
+LM
+ek
+KJ
+KJ
+KJ
+KJ
+KJ
+ec
+Km
+Km
+XL
+XL
+XL
+xB
+Xm
+Uo
+rV
 Dk
 Dk
-Ep
 Ep
 Ep
 Ep
@@ -5212,25 +5655,25 @@ bs
 nY
 Uo
 Uo
+mz
+qX
+cZ
+cZ
+cZ
+cZ
+dS
+DQ
+ec
+pU
 Km
-Km
-Km
+LY
 Gh
-xm
-Km
-Km
-hX
-Ao
-Km
-Km
-Uo
-Uo
-ER
-Un
-Ya
-Uo
+Pn
+Gh
+Ay
+zw
 Dk
-Ep
+Dk
 Ep
 Ep
 Ep
@@ -5263,24 +5706,24 @@ qW
 dK
 nY
 Uo
+bF
+Km
+Km
+Gh
+cu
+Km
+Km
+Km
+hX
+Ao
+Km
+Km
 Uo
-Km
-Km
-Gh
-Gh
-Gh
-TL
-Km
-Km
-Km
-Km
-Rd
-Gh
-Gh
-kT
-uZ
-rp
-UM
+Uo
+ER
+Un
+Ya
+an
 Dk
 Ep
 Ep
@@ -5317,22 +5760,22 @@ nY
 Uo
 Uo
 Km
-Km
-Uo
-Uo
-Uo
-Uo
-Uo
+bq
+bl
+bc
 Km
 Km
 Km
-tX
-VY
-Uo
-Uo
-Uo
-Ya
-Uo
+Km
+Km
+Km
+av
+Gh
+Gh
+kT
+uZ
+rp
+UM
 Dk
 Ep
 Ep
@@ -5367,30 +5810,30 @@ qW
 JZ
 nY
 Uo
-Xl
+Uo
+Km
+bu
+bl
+bd
+aQ
+aQ
+aH
+Gh
 Km
 Km
-Gh
-Gh
-Gh
-Gh
-Gh
-Gh
-Gh
-Km
-Km
-Km
-Gh
-Gh
-Gh
-kj
-Gh
+tX
+VY
+Uo
+Uo
+Uo
+Ya
+Uo
 Dk
-Dk
-Dk
-Dk
-Dk
-Dk
+Ep
+Ep
+Ep
+Ep
+Ep
 "}
 (26,1,1) = {"
 Ep
@@ -5419,29 +5862,29 @@ qW
 JZ
 nY
 Uo
-Uo
+Xl
 Km
-Uo
-Uo
-Uo
-DX
-Uo
-Uo
-Uo
-Uo
-OP
-dL
+bv
+bm
+Gh
+dK
+dK
+Gh
+Gh
+Gh
 Km
-Uo
-Uo
-Uo
-Ya
-Uo
+Km
+Km
+Gh
+Gh
+Gh
+kj
+Gh
 Dk
-wR
-JK
-TN
-TN
+Dk
+Dk
+Dk
+Dk
 Dk
 "}
 (27,1,1) = {"
@@ -5473,27 +5916,27 @@ nY
 Uo
 Uo
 Km
-Gh
-Gh
-Gh
+bw
+Uo
+be
+aY
+aR
+aI
+Uo
+Uo
+OP
+dL
 Km
-Gh
-Gh
-Gh
-Gh
-Gh
-Gh
-Km
-Gh
-Gh
-Gh
-Ay
-Gh
+Uo
+Uo
+Uo
+Ya
+Uo
 Dk
-Mg
+wR
 JK
-JK
-JK
+TN
+TN
 Dk
 "}
 (28,1,1) = {"
@@ -5523,26 +5966,26 @@ qW
 JZ
 nY
 Uo
-EG
+Uo
 Km
 oa
-Uo
-Xl
+Gh
+bd
 Km
-ZK
-Uo
-NS
-Uo
-Yo
-Uo
 Km
+aJ
+aB
+Gh
+Gh
+Gh
 Km
 Gh
-cu
-Km
-Km
+Gh
+Gh
+ao
+Gh
 Dk
-SA
+Mg
 JK
 JK
 JK
@@ -5574,37 +6017,89 @@ RX
 Ss
 Yv
 nY
+Uo
+EG
+Km
+bx
+Uo
+Xl
+Km
+aV
+uS
+aC
+NS
+Uo
+Yo
+Km
+Km
+Gh
+cu
+Km
+Km
+Dk
+SA
+JK
+JK
+JK
+Dk
+"}
+(30,1,1) = {"
+wc
+bQ
+bO
+bL
+nY
+nY
+nY
+nY
+nY
+nY
+nY
+nY
+nY
+nY
+nY
+nY
+nY
+nY
+nY
+nY
+nY
+nY
+nY
+nY
+nY
 nY
 nY
 aZ
 Gh
 Gh
 Gh
-Km
-Gh
-uS
-Gh
+nY
+nY
+yq
+aD
+ay
 XH
 HY
+WA
+ar
 Gh
 Gh
-Gh
-Gh
-Gh
-Gh
+ap
 Py
 Dk
-JN
+aj
 JK
 vV
 tT
 Dk
 "}
-(30,1,1) = {"
-Dk
-nY
-nY
-nY
+(31,1,1) = {"
+wc
+bO
+bP
+bM
 nY
 nY
 nY
@@ -5633,13 +6128,13 @@ Uo
 Uo
 Uo
 Km
-Nm
-yq
+aW
+gC
+aC
 zI
 Uv
 ze
-Uo
-Uo
+MK
 Uo
 Uo
 Uo
@@ -5652,10 +6147,10 @@ Dk
 Dk
 Dk
 "}
-(31,1,1) = {"
-Dk
-nY
-nY
+(32,1,1) = {"
+wc
+bR
+aF
 nY
 nY
 nY
@@ -5684,18 +6179,18 @@ aZ
 Gh
 Gh
 Gh
-Km
-Gh
-gC
-Gh
+nY
+nY
+aL
+aD
+az
 fX
 Gh
-Gh
-Gh
-Gh
+au
+as
 XT
 Gh
-Gh
+aq
 Py
 Dk
 Fz
@@ -5704,7 +6199,7 @@ EM
 Dk
 Dk
 "}
-(32,1,1) = {"
+(33,1,1) = {"
 Dk
 Du
 dz
@@ -5737,12 +6232,12 @@ Uo
 Uo
 Xl
 Km
-ZK
-Uo
+aV
+aM
+aC
 Ko
 Uo
 At
-Uo
 Km
 Km
 Km
@@ -5756,7 +6251,7 @@ JK
 JK
 Dk
 "}
-(33,1,1) = {"
+(34,1,1) = {"
 Dk
 Ci
 qW
@@ -5785,13 +6280,13 @@ nY
 Uo
 Uo
 Km
+by
 Gh
-Gh
-Gh
+bc
 Km
-Gh
-Gh
-Gh
+Km
+aN
+aG
 Gh
 Gh
 Gh
@@ -5804,11 +6299,11 @@ HL
 Dk
 Jd
 ZF
-Ly
+af
 JK
 Dk
 "}
-(34,1,1) = {"
+(35,1,1) = {"
 Dk
 kK
 qW
@@ -5837,12 +6332,12 @@ nY
 Uo
 Uo
 Km
-Uo
-Uo
-Uo
-rq
-Uo
-Uo
+bz
+bo
+bf
+ba
+aQ
+aH
 Uo
 Uo
 Uo
@@ -5860,7 +6355,7 @@ uC
 JK
 Dk
 "}
-(35,1,1) = {"
+(36,1,1) = {"
 Dk
 kK
 qW
@@ -5892,8 +6387,8 @@ Km
 Km
 Gh
 Gh
-WA
-Gh
+dK
+dK
 Gh
 Gh
 Gh
@@ -5912,7 +6407,7 @@ Vx
 JK
 Dk
 "}
-(36,1,1) = {"
+(37,1,1) = {"
 Dk
 kK
 qW
@@ -5943,10 +6438,10 @@ Xl
 Km
 Km
 Km
-Uo
-kP
-Ip
-Uo
+bg
+aR
+aR
+aI
 Uo
 Uo
 Km
@@ -5957,14 +6452,14 @@ JK
 Tx
 JK
 nY
-dv
+al
 JK
 JK
 JK
 JK
 Dk
 "}
-(37,1,1) = {"
+(38,1,1) = {"
 Dk
 kK
 qW
@@ -5995,10 +6490,10 @@ Uo
 Km
 gi
 rr
-Gh
-WA
-Gh
-Gh
+bh
+Km
+Km
+aO
 Gh
 Gh
 Km
@@ -6016,7 +6511,7 @@ JK
 zx
 Dk
 "}
-(38,1,1) = {"
+(39,1,1) = {"
 Dk
 kK
 qW
@@ -6047,14 +6542,14 @@ Uo
 Km
 Km
 Km
-Uo
-MK
-Uo
+bi
+bb
+Km
 Uo
 Uo
 Uo
 Km
-CF
+aw
 ZF
 JK
 JK
@@ -6068,7 +6563,7 @@ JK
 Xz
 Dk
 "}
-(39,1,1) = {"
+(40,1,1) = {"
 Dk
 kK
 qW
@@ -6115,12 +6610,12 @@ Km
 Km
 Dk
 Dk
-ut
-DM
-Ig
+ai
+ag
+ab
 Dk
 "}
-(40,1,1) = {"
+(41,1,1) = {"
 Dk
 kK
 qW
@@ -6172,7 +6667,7 @@ Dk
 Dk
 Dk
 "}
-(41,1,1) = {"
+(42,1,1) = {"
 Dk
 kK
 qW
@@ -6209,7 +6704,7 @@ xv
 Km
 nY
 nY
-nY
+ax
 GX
 zP
 nY
@@ -6224,7 +6719,7 @@ Ep
 Ep
 Ep
 "}
-(42,1,1) = {"
+(43,1,1) = {"
 Dk
 kK
 qW
@@ -6253,7 +6748,7 @@ nY
 Uo
 Km
 Km
-uD
+bA
 JK
 JK
 JK
@@ -6276,7 +6771,7 @@ Ep
 Ep
 Ep
 "}
-(43,1,1) = {"
+(44,1,1) = {"
 Dk
 Ci
 qW
@@ -6328,7 +6823,7 @@ Ep
 Ep
 Ep
 "}
-(44,1,1) = {"
+(45,1,1) = {"
 Dk
 qx
 Ss
@@ -6380,7 +6875,7 @@ Ep
 Ep
 Ep
 "}
-(45,1,1) = {"
+(46,1,1) = {"
 Dk
 Dk
 Dk
@@ -6432,7 +6927,7 @@ Ep
 Ep
 Ep
 "}
-(46,1,1) = {"
+(47,1,1) = {"
 Ep
 Ep
 Ep
@@ -6446,7 +6941,7 @@ Ep
 Ep
 Ep
 Dk
-nY
+bJ
 nY
 nY
 nY
@@ -6461,7 +6956,7 @@ nY
 Uo
 Km
 BC
-uf
+bB
 nY
 oA
 rJ
@@ -6484,7 +6979,7 @@ Ep
 Ep
 Ep
 "}
-(47,1,1) = {"
+(48,1,1) = {"
 Ep
 Ep
 Ep
@@ -6536,7 +7031,7 @@ Ep
 Ep
 Ep
 "}
-(48,1,1) = {"
+(49,1,1) = {"
 Ep
 Ep
 Ep
@@ -6588,7 +7083,7 @@ Ep
 Ep
 Ep
 "}
-(49,1,1) = {"
+(50,1,1) = {"
 Ep
 Ep
 Ep
@@ -6619,12 +7114,12 @@ Dk
 no
 Ot
 Ka
-aF
+bj
 no
 Dk
 Ep
 Dk
-Eu
+aA
 nY
 nY
 uK
@@ -6640,7 +7135,7 @@ Ep
 Ep
 Ep
 "}
-(50,1,1) = {"
+(51,1,1) = {"
 Ep
 Ep
 Ep
@@ -6692,58 +7187,6 @@ Ep
 Ep
 Ep
 "}
-(51,1,1) = {"
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Dk
-TX
-TX
-Dk
-Dk
-Dk
-Dk
-Dk
-Dk
-Dk
-Dk
-Ep
-Ep
-Ep
-Ep
-"}
 (52,1,1) = {"
 Ep
 Ep
@@ -6781,16 +7224,16 @@ Ep
 Ep
 Ep
 Dk
+TX
+TX
 Dk
 Dk
 Dk
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
-Ep
+Dk
+Dk
+Dk
+Dk
+Dk
 Ep
 Ep
 Ep
@@ -6832,10 +7275,10 @@ Ep
 Ep
 Ep
 Ep
-Ep
-Ep
-Ep
-Ep
+Dk
+Dk
+Dk
+Dk
 Ep
 Ep
 Ep

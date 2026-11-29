@@ -38,7 +38,7 @@
 
 /datum/spaceport/vanguard
 	name = "Irkala Station"
-	docking_message = "Attention, USCM vessel. We are launching umbilical cords and deploying a squad to investigate the nature of your distress in accordance with the Military Aid Act of 2162."
+	docking_message = "Attention, USCM vessel. We are launching umbilical cords and deploying a squad to investigate the nature of your distress in accordance with the Military Aid Act of 2161."
 	undocking_message = "Almayer, Irkala Control. There is nobody left answering us from the inside. We cannot let that ship take this station with it. We're releasing you now, sorry."
 	allies = list(
 		/datum/emergency_call/contractors,
@@ -54,7 +54,7 @@
 
 /datum/spaceport/royal_commandos
 	name = "Port Yamanashi"
-	docking_message = "Attention, USCM vessel. Initiate docking procedures immediately, we are deploying a squad to investigate the nature of your distress in accordance with the Military Aid Act of 2162." //i liked the idea of the almayer docking itself to a port
+	docking_message = "Attention, USCM vessel. Initiate docking procedures immediately, we are deploying a squad to investigate the nature of your distress in accordance with the Military Aid Act of 2161." //i liked the idea of the almayer docking itself to a port
 	undocking_message = "The ship is lost. Dockmaster, cast her off! Quarantine protocols will remain in force, may the dead have peace. Godspeed."
 	allies = list(
 		/datum/emergency_call/royal_marines,
@@ -62,7 +62,7 @@
 
 /datum/spaceport/pmc
 	name = "Tenshoku Station"
-	docking_message = "Attention, USCM vessel. Initiate docking procedures immediately, we are deploying a squad to investigate the nature of your distress in accordance with the Military Aid Act of 2162."
+	docking_message = "Attention, USCM vessel. Initiate docking procedures immediately, we are deploying a squad to investigate the nature of your distress in accordance with the Military Aid Act of 2161."
 	undocking_message = "Cut the umbilical, but don't destroy the ship. Contact Director Kessler, Special Projects Division. Tell him we have a live infestation in control of an Arikara-class warship. Yes, intact. He'll want to see this personally."
 	allies = list(
 		/datum/emergency_call/pmc,
