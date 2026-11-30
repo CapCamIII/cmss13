@@ -1378,7 +1378,7 @@
 
 /obj/item/device/radio/headset/distress/contractor
 	name = "VAI Headset"
-	desc = "A special headset used by Vanguard's Arrow International mercenaries, features a non-standard brace. Channels are as follows: :g - public, :v - marine command."
+	desc = "A special headset used by Vanguard's Arrow Interstellar mercenaries, features a non-standard brace. Channels are as follows: :g - public, :v - marine command."
 	frequency = VAI_FREQ
 	icon_state = "vai_headset"
 	initial_keys = list(/obj/item/device/encryptionkey/contractor)

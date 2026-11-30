@@ -238,7 +238,7 @@
 
 /obj/item/clothing/head/beret/contractor
 	name = "Black Beret"
-	desc = "A black beret adorned with a shield and arrow, the symbol of Vanguard's Arrow International, announcing to the world that the wearer is a true gun for hire."
+	desc = "A black beret adorned with a shield and arrow, the symbol of Vanguard's Arrow Interstellar, announcing to the world that the wearer is a true gun for hire."
 	icon_state = "centcomofficerberet"
 
 /obj/item/clothing/head/headband

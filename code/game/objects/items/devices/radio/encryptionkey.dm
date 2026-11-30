@@ -365,7 +365,7 @@
 
 
 /obj/item/device/encryptionkey/contractor
-	name = "\improper Vanguard's Arrow International Radio Encryption Key"
+	name = "\improper Vanguard's Arrow Interstellar Radio Encryption Key"
 	icon_state = "sl_key"
 	channels = list("Command" = TRUE, "Almayer" = TRUE)
 

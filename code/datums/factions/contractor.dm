@@ -1,5 +1,5 @@
 /datum/faction/contractor
-	name = "Vanguard's Arrow International"
+	name = "Vanguard's Arrow Interstellar"
 	faction_tag = FACTION_CONTRACTOR
 	base_icon_file = 'icons/mob/hud/factions/vaipo.dmi'
 
