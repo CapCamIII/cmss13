@@ -1464,8 +1464,8 @@ GLOBAL_LIST_INIT(rebel_rifles, list(
 	var/random_beltgun = rand(1,6)
 	switch(random_beltgun)
 		if(1 to 4) // 50% normal m1911 socom
-			new_human.equip_to_slot_or_del(new /obj/item/storage/belt/gun/m4a3/m1911/socom, WEAR_WAIST)
+			new_human.equip_to_slot_or_del(new /obj/item/storage/belt/gun/m4a3/m1911/socom/black, WEAR_WAIST)
 		if(5) // 20% m1911 socom burst-fire
-			new_human.equip_to_slot_or_del(new /obj/item/storage/belt/gun/m4a3/m1911/socom_burst, WEAR_WAIST)
+			new_human.equip_to_slot_or_del(new /obj/item/storage/belt/gun/m4a3/m1911/socom_burst/black, WEAR_WAIST)
 		if(6) // 20% highpower .45
-			new_human.equip_to_slot_or_del(new /obj/item/storage/belt/gun/m4a3/highpower/tactical, WEAR_WAIST)
+			new_human.equip_to_slot_or_del(new /obj/item/storage/belt/gun/m4a3/highpower/tactical/black, WEAR_WAIST)

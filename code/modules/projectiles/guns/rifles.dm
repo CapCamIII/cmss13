@@ -142,16 +142,7 @@
 	current_mag = /obj/item/ammo_magazine/rifle/ap
 	starting_attachment_types = list(/obj/item/attachable/magnetic_harness, /obj/item/attachable/angledgrip, /obj/item/attachable/suppressor, /obj/item/attachable/stock/rifle/collapsible)
 
-/obj/item/weapon/gun/rifle/m41a/contractor
-	icon = 'icons/obj/items/weapons/guns/guns_by_map/urban/guns_obj.dmi'
-	item_icons = list(
-		WEAR_L_HAND = 'icons/obj/items/weapons/guns/guns_by_map/urban/guns_lefthand.dmi',
-		WEAR_R_HAND = 'icons/obj/items/weapons/guns/guns_by_map/urban/guns_righthand.dmi',
-		WEAR_BACK = 'icons/obj/items/weapons/guns/guns_by_map/urban/back.dmi',
-		WEAR_J_STORE = 'icons/obj/items/weapons/guns/guns_by_map/urban/suit_slot.dmi'
-	)
-	map_specific_decoration = FALSE
-	current_mag = /obj/item/ammo_magazine/rifle/ap
+/obj/item/weapon/gun/rifle/m41a/tactical/grenade
 	starting_attachment_types = list(/obj/item/attachable/magnetic_harness, /obj/item/attachable/attached_gun/grenade/preloaded, /obj/item/attachable/stock/rifle/collapsible)
 
 /obj/item/weapon/gun/rifle/m41a/army
@@ -519,19 +510,15 @@
 /obj/item/weapon/gun/rifle/m41aMK1/ap //for making it start with ap loaded
 	current_mag = /obj/item/ammo_magazine/rifle/m41aMK1/ap
 
-/obj/item/weapon/gun/rifle/m41aMK1/contractor
-	icon = 'icons/obj/items/weapons/guns/guns_by_faction/colony/assault_rifles.dmi'
-	icon_state = "m41amk1_contractor"
-	item_state = "m41amk1_contractor"
-	starting_attachment_types = list(/obj/item/attachable/attached_gun/grenade/mk1/preloaded/contractor, /obj/item/attachable/magnetic_harness, /obj/item/attachable/stock/rifle/collapsible)
-	current_mag = /obj/item/ammo_magazine/rifle/m41aMK1/ap
-
 /obj/item/weapon/gun/rifle/m41aMK1/tactical
 	icon = 'icons/obj/items/weapons/guns/guns_by_faction/colony/assault_rifles.dmi'
 	icon_state = "m41amk1_contractor"
 	item_state = "m41amk1_contractor"
 	starting_attachment_types = list(/obj/item/attachable/attached_gun/grenade/mk1/preloaded/contractor, /obj/item/attachable/suppressor, /obj/item/attachable/magnetic_harness, /obj/item/attachable/stock/rifle/collapsible)
 	current_mag = /obj/item/ammo_magazine/rifle/m41aMK1/ap
+
+/obj/item/weapon/gun/rifle/m41aMK1/tactical/unsuppressed
+	starting_attachment_types = list(/obj/item/attachable/attached_gun/grenade/mk1/preloaded/contractor, /obj/item/attachable/magnetic_harness, /obj/item/attachable/stock/rifle/collapsible)
 
 /obj/item/weapon/gun/rifle/m41aMK1/anchorpoint
 	desc = "A classic M41 MK1 Pulse Rifle painted in a fresh coat of the classic Humbrol 170 camouflage. This one appears to be used by the Colonial Marine contingent aboard Anchorpoint Station, and is equipped with an underbarrel shotgun. Uses 10x24mm caseless ammunition."
@@ -540,7 +527,7 @@
 
 /obj/item/weapon/gun/rifle/m41aMK1/anchorpoint/gl
 	desc = "A classic M41 MK1 Pulse Rifle painted in a fresh coat of the classic Humbrol 170 camouflage. This one appears to be used by the Colonial Marine contingent aboard Anchorpoint Station, and is equipped with an underbarrel grenade launcher. Uses 10x24mm caseless ammunition."
-	starting_attachment_types = list(/obj/item/attachable/stock/rifle/collapsible, /obj/item/attachable/attached_gun/grenade/mk1/preloaded)
+	starting_attachment_types = list(/obj/item/attachable/stock/rifle/collapsible, /obj/item/attachable/attached_gun/grenade/mk1)
 
 //----------------------------------------------
 //Special gun for the CO to replace the smartgun
