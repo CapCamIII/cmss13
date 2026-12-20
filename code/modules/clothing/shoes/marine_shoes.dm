@@ -266,9 +266,6 @@
 /obj/item/clothing/shoes/marine/merc/knife
 	spawn_item_type = /obj/item/attachable/bayonet
 
-/obj/item/clothing/shoes/marine/merc/knife/upp
-	spawn_item_type = /obj/item/attachable/bayonet/upp
-
 /obj/item/clothing/shoes/marine/ress
 	name = "armored sandals"
 	icon_state = "sandals"

@@ -1233,9 +1233,9 @@ GLOBAL_LIST_INIT(rebel_rifles, list(
 
 /datum/equipment_preset/proc/spawn_contractor_covert_uniform(mob/living/carbon/human/new_human)
 	var/vairspath = pick(
-		/obj/item/clothing/under/marine/veteran/contractor/blue,
-		/obj/item/clothing/under/marine/veteran/contractor/grey,
-		/obj/item/clothing/under/marine/veteran/contractor,
+		/obj/item/clothing/under/marine/veteran/contractor/oversuit,
+		/obj/item/clothing/under/marine/veteran/contractor/oversuit/green,
+		/obj/item/clothing/under/marine/veteran/contractor/oversuit/blue,
 		)
 	new_human.equip_to_slot_or_del(new vairspath, WEAR_BODY)
 
@@ -1246,7 +1246,6 @@ GLOBAL_LIST_INIT(rebel_rifles, list(
 		/obj/item/clothing/suit/storage/marine/veteran/contractor/variantone,
 		/obj/item/clothing/suit/storage/marine/veteran/contractor/varianttwo,
 		/obj/item/clothing/suit/storage/marine/veteran/contractor/variantthree,
-		/obj/item/clothing/suit/storage/marine/veteran/contractor/variantfour,
 		)
 	new_human.equip_to_slot_or_del(new armorpath, WEAR_JACKET)
 
@@ -1258,11 +1257,11 @@ GLOBAL_LIST_INIT(rebel_rifles, list(
 	new_human.equip_to_slot_or_del(new glassespath, WEAR_EYES)
 
 /datum/equipment_preset/proc/spawn_vairs_headwear(mob/living/carbon/human/new_human)
-	var/random_vairs_headwear = rand(1, 10)
+	var/random_vairs_headwear = rand(1, 10)//30% of no headwear, use the hood built into the uniform
 	switch(random_vairs_headwear)
-		if(1 to 9) // 90% normal helmet
+		if(1 to 6) // 60% normal helmet
 			new_human.equip_to_slot_or_del(new /obj/item/clothing/head/helmet/marine/contractor(new_human), WEAR_HEAD)
-		if(10) //10% beret
+		if(7) //10% beret
 			new_human.equip_to_slot_or_del(new /obj/item/clothing/head/beret/contractor(new_human), WEAR_HEAD)
 
 

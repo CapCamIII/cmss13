@@ -1170,9 +1170,6 @@
 /obj/item/clothing/suit/storage/marine/veteran/contractor/variantthree
 	icon_state = "vaipo_4"
 
-/obj/item/clothing/suit/storage/marine/veteran/contractor/variantfour
-	icon_state = "vaipo_5"
-
 /obj/item/clothing/suit/storage/marine/veteran/contractor/leader
 	name = "\improper modified M3 pattern contractor armor"
 	desc = "A set of well-worn M3 pattern armor, some spots have been uparmored, others stripped down, and there's a multitude of pouches strapped on. Some of the CBRN and acidic protection's been stripped off, but some extra armor panels make up for it in bullet and melee resistance. Someone's strapped on even more pouches and replaced the standard TNR shoulder lamp with something higher powered."

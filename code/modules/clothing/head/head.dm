@@ -241,6 +241,33 @@
 	desc = "A black beret adorned with a shield and arrow, the symbol of Vanguard's Arrow Interstellar, announcing to the world that the wearer is a true gun for hire."
 	icon_state = "centcomofficerberet"
 
+/obj/item/clothing/head/contractor_hood
+	name = "\improper NBC hood"
+	desc = "A lightly armored chemical hood. It's designed to be tightened around any sort of gasmask a user might be wearing."
+	icon = 'icons/obj/items/clothing/hats/misc_ert_colony.dmi'
+	icon_state = "vaiso_hood"
+	item_icons = list(
+		WEAR_HEAD = 'icons/mob/humans/onmob/clothing/head/misc_ert_colony.dmi'
+	)
+	flags_inv_hide = HIDEEARS|HIDEALLHAIR
+	item_state = "vaiso_hood"
+
+/obj/item/clothing/head/contractor_hood/green
+	icon = 'icons/obj/items/clothing/hats/misc_ert_colony.dmi'
+	icon_state = "vaiso_hood_green"
+	item_icons = list(
+		WEAR_HEAD = 'icons/mob/humans/onmob/clothing/head/misc_ert_colony.dmi'
+	)
+	item_state = "vaiso_hood_green"
+
+/obj/item/clothing/head/contractor_hood/blue
+	icon = 'icons/obj/items/clothing/hats/misc_ert_colony.dmi'
+	icon_state = "vaiso_hood_blue"
+	item_icons = list(
+		WEAR_HEAD = 'icons/mob/humans/onmob/clothing/head/misc_ert_colony.dmi'
+	)
+	item_state = "vaiso_hood_blue"
+
 /obj/item/clothing/head/headband
 	name = "headband"
 	desc = "A rag typically worn by the less-orthodox weapons operators. While it offers no protection, it is certainly comfortable to wear compared to the standard helmet. Comes in two stylish colors."

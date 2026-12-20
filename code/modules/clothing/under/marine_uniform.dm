@@ -1541,6 +1541,22 @@
 	icon_state = "vaipo_uniform_blue2"
 	worn_state = "vaipo_uniform_blue2"
 
+/obj/item/clothing/under/marine/veteran/contractor/oversuit
+	name = "\improper NBC oversuit"
+	desc = "A lightly armored oversuit meant to be worn over regular clothing. Suits like this are popular with mercenaries, rebels, and pirates expecting to fight in hazardous enviroments, though an armored pressure suit is still prefered in most cases."
+	hood_state = /obj/item/clothing/head/contractor_hood
+	icon_state = "vaiso_uniform"
+	worn_state = "vaiso_uniform"
+
+/obj/item/clothing/under/marine/veteran/contractor/oversuit/green
+	hood_state = /obj/item/clothing/head/contractor_hood/green
+	icon_state = "vaiso_uniform_green"
+	worn_state = "vaiso_uniform_green"
+
+/obj/item/clothing/under/marine/veteran/contractor/oversuit/blue
+	hood_state = /obj/item/clothing/head/contractor_hood/blue
+	icon_state = "vaiso_uniform_blue"
+	worn_state = "vaiso_uniform_blue"
 ////// Civilians /////////
 
 /obj/item/clothing/under/marine/ua_riot
