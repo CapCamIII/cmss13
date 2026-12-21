@@ -64,9 +64,27 @@
 
 /obj/item/clothing/mask/balaclava/tactical
 	name = "green balaclava"
-	desc = "A basic single eye-hole balaclava, available in almost every sporting goods, outdoor supply, or military surplus store in existence, protects your face from the cold almost as well as it conceals it. This one is in a non-standard green color."
+	desc = "A basic single-hole balaclava, available in almost every sporting goods, outdoor supply, or military surplus store in existence, protects your face from the cold almost as well as it conceals it. This one is in a non-standard green color."
 	icon_state = "swatclava"
 	item_state = "swatclava"
+
+/obj/item/clothing/mask/balaclava/twohole
+	name = "balaclava"
+	desc = "A basic two-hole balaclava, available in almost every sporting goods, outdoor supply, or military surplus store in existence, protects your face from the cold almost as well as it conceals it."
+	icon_state = "balaclava_two"
+	item_state = "balaclava_two"
+
+/obj/item/clothing/mask/balaclava/twohole_mouth
+	name = "balaclava"
+	desc = "A basic two-hole balaclava, available in almost every sporting goods, outdoor supply, or military surplus store in existence, protects your face from the cold almost as well as it conceals it."
+	icon_state = "balaclava_twomouth"
+	item_state = "balaclava_twomouth"
+
+/obj/item/clothing/mask/balaclava/threehole
+	name = "balaclava"
+	desc = "A basic three-hole balaclava, available in almost every sporting goods, outdoor supply, or military surplus store in existence, protects your face from the cold almost as well as it conceals it."
+	icon_state = "balaclava_three"
+	item_state = "balaclava_three"
 
 /obj/item/clothing/mask/luchador
 	name = "Luchador Mask"

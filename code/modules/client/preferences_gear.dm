@@ -266,6 +266,18 @@ GLOBAL_LIST_EMPTY(roles_with_gear)
 	display_name = "Balaclava, green"
 	path = /obj/item/clothing/mask/balaclava/tactical
 
+/datum/gear/mask/balaclava_twohole
+	display_name = "Balaclava, two-hole"
+	path = /obj/item/clothing/mask/balaclava/twohole
+
+/datum/gear/mask/balaclava_twohole
+	display_name = "Balaclava, two-hole mouth"
+	path = /obj/item/clothing/mask/balaclava/twohole_mouth
+
+/datum/gear/mask/balaclava_threehole
+	display_name = "Balaclava, three-hole"
+	path = /obj/item/clothing/mask/balaclava/threehole
+
 /datum/gear/mask/coif
 	display_name = "Coif"
 	path = /obj/item/clothing/mask/rebreather/scarf

@@ -1751,7 +1751,7 @@
 	new /obj/item/ammo_magazine/pistol/m1911(src)
 
 /obj/item/storage/belt/gun/m4a3/m1911/socom_burst/fill_preset_inventory()
-	handle_item_insertion(new /obj/item/weapon/gun/pistol/m1911/socom/burst())
+	handle_item_insertion(new /obj/item/weapon/gun/pistol/m1911/socom/burst/equipped())
 	new /obj/item/ammo_magazine/pistol/m1911/extended(src)
 	new /obj/item/ammo_magazine/pistol/m1911/extended(src)
 	new /obj/item/ammo_magazine/pistol/m1911/extended(src)

@@ -1249,21 +1249,67 @@ GLOBAL_LIST_INIT(rebel_rifles, list(
 		)
 	new_human.equip_to_slot_or_del(new armorpath, WEAR_JACKET)
 
-/datum/equipment_preset/proc/spawn_bimex_glasses(mob/living/carbon/human/new_human)//VAIPO are bimex patriots
-	var/glassespath = pick(
-		/obj/item/clothing/glasses/sunglasses/big,
-		/obj/item/clothing/glasses/sunglasses/big/new_bimex/black,
-		)
-	new_human.equip_to_slot_or_del(new glassespath, WEAR_EYES)
+/datum/equipment_preset/proc/spawn_vaipo_facegear(mob/living/carbon/human/new_human)
+	var/random_face = rand(1,12)
+	switch(random_face)
+		if(1 to 4)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/glasses/sunglasses/big, WEAR_EYES)
+		if(5 to 8)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/glasses/sunglasses/big/new_bimex/black, WEAR_EYES)
+		if(9)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/balaclava, WEAR_FACE)
+		if(10)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/balaclava/twohole, WEAR_FACE)
+		if(11)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/balaclava/twohole_mouth, WEAR_FACE)
+		if(12)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/balaclava/threehole, WEAR_FACE)
 
 /datum/equipment_preset/proc/spawn_vairs_headwear(mob/living/carbon/human/new_human)
-	var/random_vairs_headwear = rand(1, 10)//30% of no headwear, use the hood built into the uniform
+	var/random_vairs_headwear = rand(1, 20)//30% of no headwear, use the hood built into the uniform
 	switch(random_vairs_headwear)
-		if(1 to 6) // 60% normal helmet
+		if(1 to 10) // 50% normal helmet
 			new_human.equip_to_slot_or_del(new /obj/item/clothing/head/helmet/marine/contractor(new_human), WEAR_HEAD)
-		if(7) //10% beret
+		if(7 to 10) //20% beret
 			new_human.equip_to_slot_or_del(new /obj/item/clothing/head/beret/contractor(new_human), WEAR_HEAD)
+		if(11 to 14) // 20% patrol cap
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/head/cmcap/urban(new_human), WEAR_HEAD)
 
+/datum/equipment_preset/proc/spawn_vairs_mask(mob/living/carbon/human/new_human)
+	var/random_gasmask = rand(1,7)
+	switch(random_gasmask)
+		if(1 to 3)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/gas/contractor, WEAR_FACE)
+		if(4)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/balaclava, WEAR_FACE)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/gas/contractor, WEAR_IN_BACK)
+		if(5)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/balaclava/twohole, WEAR_FACE)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/gas/contractor, WEAR_IN_BACK)
+		if(6)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/balaclava/twohole_mouth, WEAR_FACE)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/gas/contractor, WEAR_IN_BACK)
+		if(7)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/balaclava/threehole, WEAR_FACE)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/gas/contractor, WEAR_IN_BACK)
+
+/datum/equipment_preset/proc/spawn_vairs_sg_mask(mob/living/carbon/human/new_human)
+	var/random_sgmask = rand(1,7)
+	switch(random_sgmask)
+		if(1 to 3)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/gas/contractor, WEAR_FACE)
+		if(4)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/balaclava, WEAR_FACE)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/gas/contractor, WEAR_IN_ACCESSORY)
+		if(5)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/balaclava/twohole, WEAR_FACE)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/gas/contractor, WEAR_IN_ACCESSORY)
+		if(6)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/balaclava/twohole_mouth, WEAR_FACE)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/gas/contractor, WEAR_IN_ACCESSORY)
+		if(7)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/balaclava/threehole, WEAR_FACE)
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/gas/contractor, WEAR_IN_ACCESSORY)
 
 /datum/equipment_preset/proc/spawn_contractor_headwear(mob/living/carbon/human/new_human)
 	var/random_contractor_headwear = rand(1,100) //65% chance for M10 helmet, 4% chance for pilot helmet, 34% chance for non-helmet headwear
