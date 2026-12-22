@@ -98,10 +98,10 @@
 	))
 
 /datum/ammo/bullet/rifle/le
-	name = "impact-detonating rifle bullet"
+	name = "armor-shredding rifle bullet"
 
-	damage = 48
-	penetration = -10
+	damage = 20
+	penetration = ARMOR_PENETRATION_TIER_4
 	pen_armor_punch = 5
 
 /datum/ammo/bullet/rifle/heap

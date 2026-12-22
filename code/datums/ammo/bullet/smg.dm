@@ -99,10 +99,13 @@
 	))
 
 /datum/ammo/bullet/smg/le
-	name = "impact-detonating submachinegun bullet"
+	name = "armor-shredding submachinegun bullet"
 
-	damage = 38
-	penetration = -10
+	scatter = SCATTER_AMOUNT_TIER_10
+	damage = 20
+	penetration = ARMOR_PENETRATION_TIER_4
+	shell_speed = AMMO_SPEED_TIER_3
+	damage_falloff = DAMAGE_FALLOFF_TIER_10
 	pen_armor_punch = 4
 
 /datum/ammo/bullet/smg/rubber

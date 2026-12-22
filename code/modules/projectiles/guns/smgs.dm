@@ -143,7 +143,7 @@
 		WEAR_BACK = 'icons/obj/items/weapons/guns/guns_by_map/urban/back.dmi',
 		WEAR_J_STORE = 'icons/obj/items/weapons/guns/guns_by_map/urban/suit_slot.dmi')
 	starting_attachment_types = list(/obj/item/attachable/stock/smg/collapsible, /obj/item/attachable/reflex, /obj/item/attachable/suppressor/sleek, /obj/item/attachable/lasersight)
-	current_mag = /obj/item/ammo_magazine/smg/m39/le
+	current_mag = /obj/item/ammo_magazine/smg/m39/extended
 	map_specific_decoration = FALSE
 
 //-------------------------------------------------------

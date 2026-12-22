@@ -1933,7 +1933,7 @@
 /obj/item/storage/belt/gun/m39/full/contractor/fill_preset_inventory()
 	handle_item_insertion(new /obj/item/weapon/gun/smg/m39/contractor(src))
 	for(var/i = 1 to storage_slots - 1)
-		new /obj/item/ammo_magazine/smg/m39/le(src)
+		new /obj/item/ammo_magazine/smg/m39/extended(src)
 
 /obj/item/storage/belt/gun/combat_rig
 	name = "\improper M276 pattern combat sidearm rig"

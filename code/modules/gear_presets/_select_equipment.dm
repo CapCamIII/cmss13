@@ -1246,24 +1246,16 @@ GLOBAL_LIST_INIT(rebel_rifles, list(
 		/obj/item/clothing/suit/storage/marine/veteran/contractor/variantone,
 		/obj/item/clothing/suit/storage/marine/veteran/contractor/varianttwo,
 		/obj/item/clothing/suit/storage/marine/veteran/contractor/variantthree,
+		/obj/item/clothing/suit/storage/marine/veteran/contractor/variantfour,
 		)
 	new_human.equip_to_slot_or_del(new armorpath, WEAR_JACKET)
 
-/datum/equipment_preset/proc/spawn_vaipo_facegear(mob/living/carbon/human/new_human)
-	var/random_face = rand(1,12)
-	switch(random_face)
-		if(1 to 4)
-			new_human.equip_to_slot_or_del(new /obj/item/clothing/glasses/sunglasses/big, WEAR_EYES)
-		if(5 to 8)
-			new_human.equip_to_slot_or_del(new /obj/item/clothing/glasses/sunglasses/big/new_bimex/black, WEAR_EYES)
-		if(9)
-			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/balaclava, WEAR_FACE)
-		if(10)
-			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/balaclava/twohole, WEAR_FACE)
-		if(11)
-			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/balaclava/twohole_mouth, WEAR_FACE)
-		if(12)
-			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/balaclava/threehole, WEAR_FACE)
+/datum/equipment_preset/proc/spawn_bimex_glasses(mob/living/carbon/human/new_human)//VAIPO are bimex patriots
+	var/glassespath = pick(
+		/obj/item/clothing/glasses/sunglasses/big,
+		/obj/item/clothing/glasses/sunglasses/big/new_bimex/black,
+		)
+	new_human.equip_to_slot_or_del(new glassespath, WEAR_EYES)
 
 /datum/equipment_preset/proc/spawn_vairs_headwear(mob/living/carbon/human/new_human)
 	var/random_vairs_headwear = rand(1, 20)//30% of no headwear, use the hood built into the uniform
@@ -1460,29 +1452,22 @@ GLOBAL_LIST_INIT(rebel_rifles, list(
 	switch(random_leadheadwear)
 		if(1 to 10) // 10% naked helmet
 			new_human.equip_to_slot_or_del(new /obj/item/clothing/head/helmet/marine/contractor(new_human), WEAR_HEAD)
-		if(11 to 15) // 5% smoker of luckies
+		if(11 to 15) // 5% imperials
 			new_human.equip_to_slot_or_del(new /obj/item/clothing/head/helmet/marine/contractor(new_human), WEAR_HEAD)
-			new_human.equip_to_slot_or_del(new /obj/item/storage/fancy/cigarettes/lucky_strikes(new_human), WEAR_IN_HELMET)
+			new_human.equip_to_slot_or_del(new /obj/item/storage/fancy/cigarettes/balaji(new_human), WEAR_IN_HELMET)
 			new_human.equip_to_slot_or_del(new /obj/item/tool/lighter/zippo(new_human), WEAR_IN_HELMET)
-		if(16 to 20) // 5% smoker of spirits
+		if(16 to 20) // 5% executives
 			new_human.equip_to_slot_or_del(new /obj/item/clothing/head/helmet/marine/contractor(new_human), WEAR_HEAD)
-			new_human.equip_to_slot_or_del(new /obj/item/storage/fancy/cigarettes/spirit(new_human), WEAR_IN_HELMET)
+			new_human.equip_to_slot_or_del(new /obj/item/storage/fancy/cigarettes/blackpack(new_human), WEAR_IN_HELMET)
 			new_human.equip_to_slot_or_del(new /obj/item/tool/lighter/zippo(new_human), WEAR_IN_HELMET)
 		if(21 to 25) // 5% smoker of cigars
 			new_human.equip_to_slot_or_del(new /obj/item/clothing/head/helmet/marine/contractor(new_human), WEAR_HEAD)
 			new_human.equip_to_slot_or_del(new /obj/item/clothing/mask/cigarette/cigar/havana(new_human), WEAR_IN_HELMET)
 			new_human.equip_to_slot_or_del(new /obj/item/storage/box/matches(new_human), WEAR_IN_HELMET)
-		if(26 to 35) // 10% goggles
-			new_human.equip_to_slot_or_del(new /obj/item/clothing/head/helmet/marine/contractor(new_human), WEAR_HEAD)
-			new_human.equip_to_slot_or_del(new /obj/item/clothing/glasses/mgoggles(new_human), WEAR_IN_HELMET)
-		if(41 to 45) // 5% headband, red
-			new_human.equip_to_slot_or_del(new /obj/item/clothing/head/helmet/marine/contractor(new_human), WEAR_HEAD)
-			new_human.equip_to_slot_or_del(new /obj/item/clothing/head/headband/red/static(new_human), WEAR_IN_HELMET)
-		if(46 to 50) // 5% headband, black
-			new_human.equip_to_slot_or_del(new /obj/item/clothing/head/helmet/marine/contractor(new_human), WEAR_HEAD)
-			new_human.equip_to_slot_or_del(new /obj/item/clothing/head/headband/intel(new_human), WEAR_IN_HELMET)
-		if(51 to 60) // 10% pilot helmet
-			new_human.equip_to_slot_or_del(new /obj/item/clothing/head/helmet/marine/pilot/contractor(new_human), WEAR_HEAD)
+		if(26 to 45) // 15% patrol cap
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/head/cmcap/urban(new_human), WEAR_HEAD)
+		if(46 to 60) // 15% radio patrol cap
+			new_human.equip_to_slot_or_del(new /obj/item/clothing/head/cmcap/bridge/urban(new_human), WEAR_HEAD)
 		if(61 to 100) // 40% beret
 			new_human.equip_to_slot_or_del(new /obj/item/clothing/head/beret/contractor(new_human), WEAR_HEAD)
 	new_human.equip_to_slot_or_del(new random_leadheadwear, WEAR_HEAD)
